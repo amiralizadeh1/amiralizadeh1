@@ -1,4 +1,3 @@
-```md
 # Dorud! I'm Amir 👋
 
 ### Scientific Machine Learning Researcher | Computational Materials | Inverse Problems
