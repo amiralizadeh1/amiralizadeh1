@@ -1,110 +1,205 @@
+```md
 # Dorud! I'm Amir 👋
 
-**PhD Graduate in Scientific Machine Learning | Computational Materials | Physics-Informed AI | Numerical Optimisation**
+### Scientific Machine Learning Researcher | Computational Materials | Inverse Problems
 
-I develop methods that combine **physics-based modelling**, **machine learning**, and **automatic differentiation** to solve inverse problems in engineering and materials science.
+> I build computational models that learn from data without forgetting the physics.
 
-My research focused on designing differentiable models that integrate governing laws with experimental observations for efficient parameter estimation and predictive modelling.
+I am a PhD graduate in **physics-informed data-driven modelling**, with a background spanning **computational materials science**, **signal processing**, and **scientific software development**.
 
----
+My work sits somewhere between equations, experiments, and Python tracebacks. I develop models that combine physical laws with limited experimental data to estimate hidden parameters, reproduce material behaviour, and support more reliable engineering predictions.
 
-## Research Interests
-
-- Scientific Machine Learning (SciML)
-- Physics-Informed Neural Networks (PINNs)
-- Automatic Differentiation
-- Numerical Optimisation
-- Computational Materials Science
-- Computational Physics
-- Digital Twins
-- Scientific Computing
-- Inverse Problems
-- Bayesian & Data-Driven Modelling
+My PhD research focused on making complex engineering simulations **differentiable**, allowing their physical parameters to be calibrated efficiently using automatic differentiation and gradient-based optimisation.
 
 ---
 
-## Featured Projects
+## What I Work On
 
-### ⭐ Differentiable KWN Calibration
+🔬 **Scientific machine learning**  
+Combining governing equations, experimental observations, and machine learning for data-scarce engineering problems.
 
-Reference implementation accompanying the paper:
+⚙️ **Differentiable physical models**  
+Reformulating recursive and discontinuous simulations so their parameters can be learned through automatic differentiation.
 
-> **Gradient-Based Calibration of a Precipitation Hardening Model for 6xxx Series Aluminium Alloys**  
-> *Metals* (2025)
+🎯 **Inverse problems**  
+Working backwards from observable measurements to estimate latent physical coefficients and system states.
 
-A differentiable implementation of the Kampmann–Wagner Numerical (KWN) precipitation model enabling gradient-based calibration using automatic differentiation.
+📊 **Uncertainty-aware modelling**  
+Exploring Bayesian calibration, bootstrap uncertainty, prediction intervals, and risk-aware engineering decisions.
 
-**Highlights**
+🧱 **Computational materials science**  
+Modelling materials from atomic-scale energetics to precipitation kinetics, microstructure evolution, and mechanical properties.
 
-- Physics-informed optimisation
-- TensorFlow automatic differentiation
-- Adam vs Powell vs Nelder–Mead benchmarking
-- Yield-strength prediction
-- Microstructure evolution
-- Fully reproducible research
-
----
-
-### ⭐ Physics-Informed Neural Networks (PINNs)
-
-Implementation of Physics-Informed Neural Networks for solving forward and inverse partial differential equations.
-
-Current work includes:
-
-- Burgers' equation
-- Inverse parameter identification
-- Sparse data reconstruction
-- PINN benchmarking
-- Optimiser comparison
-- Monte Carlo runs
+💻 **Reproducible scientific software**  
+Building modular simulation workflows with automated testing, configuration files, structured outputs, and HPC execution.
 
 ---
 
-### ⭐ Scientific Optimisation
+## Selected Research and Projects
 
-Collection of optimisation algorithms applied to scientific models.
+### Differentiable Precipitation-Hardening Model
 
-Topics include
+I developed a differentiable implementation of the **Kampmann–Wagner Numerical (KWN)** model for precipitation hardening in 6xxx aluminium alloys.
 
-- Gradient-based optimisation
-- Gradient-free optimisation
-- Inverse problems
-- Parameter calibration
-- Scientific benchmarking
+The model connects:
+
+- CALPHAD-informed thermodynamics
+- nucleation
+- precipitate growth and coarsening
+- solute depletion
+- microstructure evolution
+- yield-strength prediction
+
+Discontinuous equations were reformulated using smooth approximations so that physical coefficients could be calibrated with TensorFlow automatic differentiation.
+
+**What came out of it:**
+
+- Reduced yield-strength prediction error from **55.28% to 4.64%**
+- Reduced calibration time to **17.9 ± 2.1 minutes**
+- Required **78–84% fewer model evaluations** than Powell and Nelder–Mead
+- Eliminated invalid parameter evaluations during optimisation
+- Recovered five hidden coefficients with less than **0.32% error** in inverse-recovery testing
+- Cross-validated internal predictions against particle radius, number density, and volume-fraction data
+
+This project became my first-author paper in *Metals*.
 
 ---
 
-## Technical Skills
+### Physics-Informed Neural Networks
 
-**Programming**
+I implemented Physics-Informed Neural Networks for forward and inverse differential-equation problems, using **Burgers' equation** as a controlled test case.
 
-- Python
-- TensorFlow
-- NumPy
-- SciPy
-- Pandas
-- Matplotlib
-- CUDA (basic)
-- Git
-- HPC
+Rather than learning only from labelled data, the neural network is trained using a combination of:
 
-**Machine Learning**
+- governing-equation residuals
+- initial and boundary conditions
+- sparse observations
+- trainable physical parameters
 
-- Physics-Informed Neural Networks
-- Convolutional Neural Networks
-- Automatic Differentiation
-- Reinforcement Learning
-- Graph Neural Networks
-- Uncertainty Analysis
+I investigated how parameter recovery changes with:
 
-**Scientific Computing**
+- limited labelled data
+- network depth and width
+- collocation-point density
+- parameter initialisation
+- optimiser behaviour
+- local-minimum sensitivity
+- physics and data loss weighting
 
-- Differential Equations
-- Numerical Methods
-- Computational Thermodynamics
-- CALPHAD
-- KWN Modelling
-- Digital Twins
+The broader goal was to understand when PINNs can provide a useful bridge between purely data-driven learning and traditional engineering simulation.
+
+---
+
+### Uncertainty-Aware Inverse Calibration
+
+I extended deterministic model calibration towards a more uncertainty-aware workflow.
+
+The project combines:
+
+- regularised inverse parameter estimation
+- multi-start optimisation
+- bootstrap-style uncertainty analysis
+- parameter and prediction intervals
+- residual-error assessment
+- safety constraints
+- interpretable risk scoring
+
+The aim is not only to produce a prediction, but also to answer a more useful engineering question:
+
+> How confident should we be in this prediction, and is it safe enough to support a decision?
+
+The workflow was implemented as a reproducible command-line pipeline and executed on the **Young Tier-2 HPC facility**.
+
+---
+
+### First-Principles Al–Mg–Si Modelling
+
+I developed a Python and Atomic Simulation Environment workflow around **Quantum ESPRESSO** to investigate early Mg–Si clustering in aluminium.
+
+The workflow covers:
+
+- elemental Al, Mg, and Si reference calculations
+- isolated Mg and Si substitutions in FCC aluminium
+- Mg–Si pairs at different neighbour separations
+- substitution formation energies
+- solute pair-binding energies
+- plane-wave-cutoff convergence
+- k-point convergence
+- SCF and structural-relaxation calculations
+- electronic and ionic convergence checks
+
+The simulations use a 32-site FCC aluminium supercell and produce structured outputs in:
+
+- CSV
+- JSON
+- CIF
+- Markdown
+
+This project connects atomic-scale energetics with my earlier work on precipitation kinetics and creates a route towards future Monte Carlo and kinetic Monte Carlo modelling.
+
+---
+
+### Robust Wireless Channel Estimation
+
+Before moving into computational materials, I worked on channel estimation for wireless communication systems affected by noise and phase distortion.
+
+I developed a **Maximum Correntropy Criterion Least Mean Squares** algorithm for estimating complex multipath channel coefficients under:
+
+- additive white Gaussian noise
+- non-Gaussian phase noise
+- time-varying multipath fading
+- quadrature amplitude modulation
+
+The work explored the trade-off between convergence speed and robustness.
+
+Under moderate phase noise, the correntropy-based approach achieved an **8 dB improvement in steady-state mean-square error** over conventional MSE-LMS estimation.
+
+This research became my first first-author journal publication and still influences how I think about noisy inverse problems today.
+
+---
+
+## From Circuits to Scientific AI
+
+I started with electronics, embedded systems, and signal processing before moving towards machine learning and computational physics.
+
+Some earlier projects include:
+
+- building a light-sensor-based solar tracking system
+- developing an Android-controlled vehicle-window prototype
+- programming Arduino and ESP8266 systems
+- designing and simulating circuits in Proteus
+- teaching digital signal processing and probability
+- exploring CUDA acceleration of scientific solvers during a UK National Open Hackathon
+
+So although most of my current code runs on CPUs, GPUs, and HPC clusters, I still enjoy projects where software eventually makes something physical happen.
+
+---
+
+## Toolbox
+
+### Languages and Scientific Computing
+
+`Python` · `MATLAB` · `NumPy` · `SciPy` · `Pandas` · `Matplotlib`
+
+### Machine Learning and Optimisation
+
+`TensorFlow` · `Automatic Differentiation` · `PINNs` · `Adam` · `Powell` · `Nelder–Mead` · `Bayesian Calibration`
+
+### Materials and Physics
+
+`KWN Modelling` · `CALPHAD` · `Kawin` · `Quantum ESPRESSO` · `ASE` · `Density Functional Theory`
+
+### Scientific Software
+
+`Git` · `GitHub` · `pytest` · `Ruff` · `YAML` · `CLI Development` · `Linux/WSL`
+
+### Research Computing
+
+`Young HPC` · `ARCHER2` · `SGE Batch Jobs` · `CUDA Fundamentals` · `Reproducible Workflows`
+
+### Engineering Background
+
+`Signal Processing` · `Wireless Communications` · `Arduino` · `ESP8266` · `Embedded Systems` · `Proteus`
 
 ---
 
@@ -123,37 +218,51 @@ Topics include
 ### Book Chapter
 
 3. **[Intelligent Processing of High-Performance Automotive Aluminium Alloys](https://doi.org/10.1016/B978-0-323-99539-9.00009-6)**  
-   Amir Alizadeh, co-author  
+   Co-author  
    Elsevier, 2024.
 
----
-
-## Current Interests
-
-I am interested in research involving
-
-- Scientific Machine Learning
-- Digital Twins
-- AI for Physics
-- Computational Materials: Computational Fluid Dynamics (CFD), Density Function Theory (DFT)
-- AI-assisted Scientific Discovery
-- Mathematical Modelling
-- Numerical Optimisation
-- Digital Electronics and Telecommunications
-- Randomness and Stochasticity
+For the complete record, visit my [Google Scholar profile](https://scholar.google.com/citations?user=3WKmiakAAAAJ&hl=en).
 
 ---
 
-## Profiles
+## Currently Exploring
 
-Google Scholar: https://scholar.google.com/citations?user=3WKmiakAAAAJ&hl=en&authuser=1
-
-LinkedIn: https://www.linkedin.com/in/amir2175/
-
-ORCID: https://orcid.org/0000-0002-2319-8596
-
-Email: alizadehamir21@gmail.com
+- uncertainty-aware digital twins
+- probabilistic physics-informed machine learning
+- multiscale materials modelling
+- links between DFT, kinetic models, and engineering-scale simulations
+- AI-assisted scientific discovery
+- scientific software for reproducible research
+- decision-making under model and data uncertainty
+- reliable machine learning for physical systems
 
 ---
 
-> *"Reproducible research through transparent, physics-informed computational modelling."*
+## Open to Collaboration
+
+I am interested in research and development involving:
+
+- scientific machine learning
+- computational materials science
+- digital twins
+- inverse problems
+- uncertainty quantification
+- physics-informed AI
+- numerical optimisation
+- computational physics
+- signal processing
+- AI-assisted engineering design
+
+---
+
+## Find Me Elsewhere
+
+- 🎓 [Google Scholar](https://scholar.google.com/citations?user=3WKmiakAAAAJ&hl=en)
+- 💼 [LinkedIn](https://www.linkedin.com/in/amir2175/)
+- 🧬 [ORCID](https://orcid.org/0000-0002-2319-8596)
+- 📧 [Email](mailto:alizadehamir21@gmail.com)
+
+---
+
+> *Reproducible research through transparent, physics-informed computational modelling.*
+```
