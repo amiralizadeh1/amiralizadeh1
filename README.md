@@ -4,9 +4,9 @@
 
 > I build computational models that learn from data without forgetting the physics.
 
-I am a PhD graduate in **physics-informed data-driven modelling**, with a background spanning **computational materials science**, **signal processing**, and **scientific software development**.
+I am a PhD graduate in **physics-informed data-driven modelling**, with a background spanning **computational materials science**, **signal processing**, and **electronics**.
 
-My work sits somewhere between equations, experiments, and Python tracebacks. I develop models that combine physical laws with limited experimental data to estimate hidden parameters, reproduce material behaviour, and support more reliable engineering predictions.
+My work sits between equations, experiments, and Python. I develop models that combine physical laws with limited experimental data to estimate hidden parameters, reproduce material behaviour, and support more reliable engineering predictions.
 
 My PhD research focused on making complex engineering simulations **differentiable**, allowing their physical parameters to be calibrated efficiently using automatic differentiation and gradient-based optimisation.
 
@@ -51,9 +51,9 @@ The model connects:
 
 Discontinuous equations were reformulated using smooth approximations so that physical coefficients could be calibrated with TensorFlow automatic differentiation.
 
-**What came out of it:**
+**Result:**
 
-- Reduced yield-strength prediction error from **55.28% to 4.64%**
+- Reduced yield-strength prediction error from **19.90% to 4.64%**
 - Reduced calibration time to **17.9 ± 2.1 minutes**
 - Required **78–84% fewer model evaluations** than Powell and Nelder–Mead
 - Eliminated invalid parameter evaluations during optimisation
@@ -127,14 +127,9 @@ The workflow covers:
 - SCF and structural-relaxation calculations
 - electronic and ionic convergence checks
 
-The simulations use a 32-site FCC aluminium supercell and produce structured outputs in:
+The simulations use a 32-site FCC aluminium supercell.
 
-- CSV
-- JSON
-- CIF
-- Markdown
-
-This project connects atomic-scale energetics with my earlier work on precipitation kinetics and creates a route towards future Monte Carlo and kinetic Monte Carlo modelling.
+This project connects atomic-scale energetics with my earlier work on precipitation kinetics.
 
 ---
 
@@ -168,37 +163,8 @@ Some earlier projects include:
 - programming Arduino and ESP8266 systems
 - designing and simulating circuits in Proteus
 - teaching digital signal processing and probability
-- exploring CUDA acceleration of scientific solvers during a UK National Open Hackathon
 
-So although most of my current code runs on CPUs, GPUs, and HPC clusters, I still enjoy projects where software eventually makes something physical happen.
-
----
-
-## Toolbox
-
-### Languages and Scientific Computing
-
-`Python` · `MATLAB` · `NumPy` · `SciPy` · `Pandas` · `Matplotlib`
-
-### Machine Learning and Optimisation
-
-`TensorFlow` · `Automatic Differentiation` · `PINNs` · `Adam` · `Powell` · `Nelder–Mead` · `Bayesian Calibration`
-
-### Materials and Physics
-
-`KWN Modelling` · `CALPHAD` · `Kawin` · `Quantum ESPRESSO` · `ASE` · `Density Functional Theory`
-
-### Scientific Software
-
-`Git` · `GitHub` · `pytest` · `Ruff` · `YAML` · `CLI Development` · `Linux/WSL`
-
-### Research Computing
-
-`Young HPC` · `ARCHER2` · `SGE Batch Jobs` · `CUDA Fundamentals` · `Reproducible Workflows`
-
-### Engineering Background
-
-`Signal Processing` · `Wireless Communications` · `Arduino` · `ESP8266` · `Embedded Systems` · `Proteus`
+So although most of my current code runs on CPUs, GPUs, and HPC clusters, I still enjoy projects where software makes a physical change.
 
 ---
 
