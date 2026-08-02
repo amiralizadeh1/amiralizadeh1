@@ -110,11 +110,21 @@ Topics include
 
 ## Publications
 
-**Gradient-Based Calibration of a Precipitation Hardening Model for 6xxx Series Aluminium Alloys**
+### Journal Articles
 
-Metals (2025)
+1. **[Gradient-Based Calibration of a Precipitation Hardening Model for 6xxx Series Aluminium Alloys](https://doi.org/10.3390/met15091035)**  
+   Amir Alizadeh, Maaouia Souissi, Mian Zhou, and Hamid Assadi  
+   *Metals*, **15**(9), 1035, 2025.
 
-Each repository contains the code required to reproduce the published results whenever possible.
+2. **[Wireless Channel Parameter Estimation in the Presence of Phase Noise Using MCC](https://doi.org/10.1007/s00034-024-02849-1)**  
+   Amir Alizadeh et al.  
+   *Circuits, Systems & Signal Processing*, **44**, 462–479, 2024.
+
+### Book Chapter
+
+3. **[Intelligent Processing of High-Performance Automotive Aluminium Alloys](https://doi.org/10.1016/B978-0-323-99539-9.00009-6)**  
+   Amir Alizadeh, co-author  
+   Elsevier, 2024.
 
 ---
 
