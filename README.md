@@ -1,10 +1,10 @@
-# Hi, I'm Amir Alizadeh 👋
+# Dorud! I'm Amir 👋
 
-**PhD Graduate in Scientific Machine Learning | Computational Modelling | Physics-Informed AI | Numerical Optimisation**
+**PhD Graduate in Scientific Machine Learning | Computational Materials | Physics-Informed AI | Numerical Optimisation**
 
-I develop computational methods that combine **physics-based modelling**, **machine learning**, and **automatic differentiation** to solve inverse problems in engineering and materials science.
+I develop methods that combine **physics-based modelling**, **machine learning**, and **automatic differentiation** to solve inverse problems in engineering and materials science.
 
-My research focuses on designing differentiable scientific models that integrate physical laws with experimental data for efficient parameter estimation and predictive modelling.
+My research focused on designing differentiable models that integrate governing laws with experimental observations for efficient parameter estimation and predictive modelling.
 
 ---
 
@@ -56,6 +56,7 @@ Current work includes:
 - Sparse data reconstruction
 - PINN benchmarking
 - Optimiser comparison
+- Monte Carlo runs
 
 ---
 
@@ -85,14 +86,15 @@ Topics include
 - Matplotlib
 - CUDA (basic)
 - Git
+- HPC
 
 **Machine Learning**
 
 - Physics-Informed Neural Networks
-- Deep Learning
-- Scientific Machine Learning
+- Convolutional Neural Networks
 - Automatic Differentiation
-- Optimisation
+- Reinforcement Learning
+- Graph Neural Networks
 - Uncertainty Analysis
 
 **Scientific Computing**
@@ -121,14 +123,14 @@ Each repository contains the code required to reproduce the published results wh
 I am interested in research involving
 
 - Scientific Machine Learning
-- AI for Science
-- Computational Engineering
-- Computational Materials
 - Digital Twins
+- AI for Physics
+- Computational Materials: Computational Fluid Dynamics (CFD), Density Function Theory (DFT)
 - AI-assisted Scientific Discovery
 - Mathematical Modelling
 - Numerical Optimisation
-- Data-driven Physical Systems
+- Digital Electronics and Telecommunications
+- Randomness and Stochasticity
 
 ---
 
